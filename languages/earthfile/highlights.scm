@@ -1,12 +1,15 @@
+"," @operator
 (string_array "," @punctuation.delimiter)
 (string_array ["[" "]"] @punctuation.bracket)
 
 [
+    "ADD"
     "ARG"
     "AS LOCAL"
     "BUILD"
     "CACHE"
     "CMD"
+    "COMMAND"
     "COPY"
     "DO"
     "ENTRYPOINT"
@@ -16,15 +19,23 @@
     "FROM"
     "FUNCTION"
     "GIT CLONE"
+    "HEALTHCHECK"
     "HOST"
     "IMPORT"
     "LABEL"
     "LET"
+    "LOCALLY"
+    "NONE"
+    "ONBUILD"
+    "PIPELINE"
     "PROJECT"
     "RUN"
     "SAVE ARTIFACT"
     "SAVE IMAGE"
     "SET"
+    "SHELL"
+    "STOPSIGNAL"
+    "TRIGGER"
     "USER"
     "VERSION"
     "VOLUME"
@@ -39,7 +50,7 @@
 
 (import_command ["IMPORT" "AS"] @keyword.control.import)
 
-(try_command ["TRY" "FINALLY" "END"] @keyword.control.exception)
+(try_command ["TRY" "CATCH" "FINALLY" "END"] @keyword.control.exception)
 
 (wait_command ["WAIT" "END"] @keyword.control)
 (with_docker_command ["WITH DOCKER" "END"] @keyword.control)

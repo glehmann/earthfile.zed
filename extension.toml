@@ -12,5 +12,5 @@ language = "Earthfile"
 
 [grammars.earthfile]
 repository = "https://github.com/glehmann/tree-sitter-earthfile"
-commit = "336001d79dd62668088bc6fe6d72a774a449fa2d"
+commit = "976e514c713c5e5036c3204eefed1c248b836c42"
 
