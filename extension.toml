@@ -1,6 +1,6 @@
 id = "earthfile"
 name = "Earthfile"
-version = "0.1.0"
+version = "0.2.0"
 schema_version = 1
 authors = ["Gaëtan Lehmann <gaetan.lehmann@gmail.com>"]
 description = "Earthly language server and syntax highlighting"
